@@ -138,10 +138,9 @@ a { color: var(--accent); }
 .btn.primary-action:hover { background: #bbedd8; }
 
 .hero {
-  position: relative;
   padding-block: 3rem 2.75rem;
   border-bottom: 1px solid var(--line);
-  background: radial-gradient(ellipse at top right, #202d28, transparent 56%);
+  background: linear-gradient(110deg, #192320, #24352d);
 }
 
 .portrait {
@@ -170,12 +169,6 @@ a { color: var(--accent); }
   font-size: 1.3rem;
   font-weight: 650;
   line-height: 1.35;
-}
-
-.hero .hero-employer {
-  margin-top: 0.4rem;
-  color: var(--text);
-  font-weight: 600;
 }
 
 .inline-actions {
