@@ -1,6 +1,31 @@
 document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  const siteHeader = document.querySelector('.site-header');
+  const navigation = [...document.querySelectorAll('.nav-list a')].map(link => ({
+    link,
+    section: document.getElementById(link.hash.slice(1))
+  }));
+
+  function updateNavigation() {
+    const marker = siteHeader.getBoundingClientRect().bottom + 40;
+    const current = navigation.findLast(({section}) => section.getBoundingClientRect().top <= marker);
+    navigation.forEach(({link}) => {
+      if (link === current?.link) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  function updateHeaderOffset() {
+    const offset = Math.ceil(siteHeader.getBoundingClientRect().height) + 12;
+    document.documentElement.style.setProperty('--header-offset', `${offset}px`);
+    updateNavigation();
+  }
+
+  window.addEventListener('scroll', updateNavigation, {passive: true});
+  const headerObserver = new ResizeObserver(updateHeaderOffset);
+  headerObserver.observe(siteHeader);
+
   const projectsContainer = document.getElementById('projects');
   const featuredContainer = document.getElementById('featured-projects');
   const modal = document.getElementById('modal');
@@ -89,4 +114,5 @@ document.addEventListener('DOMContentLoaded',()=>{
     });
     (project.featured ? featuredContainer : projectsContainer).appendChild(card);
   });
+  updateHeaderOffset();
 });

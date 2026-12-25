@@ -11,45 +11,43 @@
     <meta property="og:description" content="Hyperscale data center deployment, network troubleshooting, and freelance software development." />
     <title>Farah Farah | Data Center Operations &amp; Network Infrastructure</title>
     <link rel="icon" href="ProfilePic/profile.PNG" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=3" />
   </head>
 
   <body>
-    <div class="app-shell">
-      <aside class="site-sidebar">
-        <div class="profile-card">
-          <div class="profile-circle">
-            <img src="ProfilePic/profile.PNG" alt="Farah Farah" onerror="this.style.display='none'" />
-          </div>
-          <div>
-            <h1 class="logo">Farah Farah</h1>
-            <p>Data Center Operations | Network Infrastructure</p>
-          </div>
-        </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#home">Farah Farah</a>
         <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-list">
-            <li><a href="#home">Overview</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
+            <li><a href="#credentials">Credentials</a></li>
             <li><a href="#projects-section">Projects</a></li>
           </ul>
         </nav>
-        <a class="resume-link" href="resume.pdf" download>Download Resume</a>
-      </aside>
+        <a class="resume-link" href="resume.pdf?v=2" target="_blank" rel="noopener" aria-label="Open résumé PDF in a new tab">R&eacute;sum&eacute; <span aria-hidden="true">&nearr;</span></a>
+      </div>
+    </header>
 
-      <div class="content-shell">
-        <header id="home" class="hero">
-          <h2>Data Center Operations &amp; Network Infrastructure</h2>
+    <div class="content-shell">
+      <main id="main" tabindex="-1">
+        <section id="home" class="hero" aria-labelledby="home-title">
+          <img class="portrait" src="ProfilePic/profile.PNG" alt="Farah Farah" width="88" height="88" />
+          <h1 id="home-title">Farah Farah</h1>
+          <p class="hero-role">Data Center Operations &amp; Network Infrastructure</p>
+          <p class="hero-employer">Data Center Field Operations Technician at EOS IT Solutions</p>
           <p>
             I deploy and troubleshoot network infrastructure in hyperscale data centers. My work includes fiber and copper cabling, rack provisioning, and link validation. I also take on freelance software development projects.
           </p>
           <div class="inline-actions">
-            <a class="btn primary-action" href="#featured-work">View Featured Work</a>
+            <a class="btn primary-action" href="#featured-work">View featured work</a>
+            <a class="btn" href="resume.pdf?v=2" download>Download r&eacute;sum&eacute;</a>
           </div>
-        </header>
+        </section>
 
-        <main id="main">
           <!-- ABOUT -->
           <section id="about" class="section-block">
             <div class="section-header">
@@ -60,9 +58,6 @@
                 I work as a <strong>Data Center Field Operations Technician at EOS IT Solutions</strong>. I support U.S. site turn-ups, install servers and network equipment, troubleshoot physical-layer issues, perform live hardware swaps, and validate port maps. I carry out changes using approved MOPs and CMOPs.
               </p>
               <p>My background in application support, backend systems, APIs, and cybersecurity helps me troubleshoot across layers and build tools for operations.</p>
-              <div class="inline-actions">
-                <a class="download" href="resume.pdf" target="_blank" rel="noopener">Open Resume</a>
-              </div>
             </div>
           </section>
 
@@ -121,7 +116,7 @@
               </div>
             </div>
 
-            <h3 class="subhead">Certifications &amp; Training</h3>
+            <h3 id="credentials" class="subhead">Certifications &amp; Training</h3>
             <ul class="cert-list">
               <li>
                 <span>CompTIA Security+</span>
@@ -129,7 +124,7 @@
               </li>
               <li>
                 <span>ETA International Fiber Optics Technician&ndash;Inside Plant (FOT-ISP)</span>
-                <span class="cert-status">Exam passed, November 2026</span>
+                <a class="cert-btn" href="https://www.credly.com/badges/a4d03179-70a3-446b-aecc-e470d56d5dec/linked_in_profile" target="_blank" rel="noopener">View</a>
               </li>
               <li>
                 <span>Google Cybersecurity Professional Certificate</span>
@@ -152,12 +147,11 @@
             <h3 class="subhead">Software Projects</h3>
             <div id="projects" class="project-grid"></div>
           </section>
-        </main>
+      </main>
 
         <footer class="site-footer">
           <p>© <span id="year"></span> Farah Farah</p>
         </footer>
-      </div>
     </div>
 
     <!-- Modal -->
@@ -167,6 +161,6 @@
     </dialog>
 
     <script src="projects.js?v=2"></script>
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
   </body>
 </html>
